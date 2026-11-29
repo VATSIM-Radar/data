@@ -14,6 +14,6 @@
   "packageManager": "yarn@4.19.0",
   "dependencies": {
     "croner": "11.0.1",
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   }
 }
