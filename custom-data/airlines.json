@@ -1746,5 +1746,11 @@
     "name": "AirBorneo",
     "callsign": "BORNEO",
     "virtual": false
+  },
+  {
+    "icao": "BLD",
+    "name": "Blade Virtual",
+    "callsign": "BLADE",
+    "virtual": true
   }
 ]
