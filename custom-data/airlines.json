@@ -1746,5 +1746,11 @@
     "name": "AirBorneo",
     "callsign": "BORNEO",
     "virtual": false
-  }
+  },
+  {
+    "icao": "XYR",
+    "name": "Xyrin Air",
+    "callsign": "YIN",
+    "virtual": true
+
 ]
