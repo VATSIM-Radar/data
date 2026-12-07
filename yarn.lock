@@ -1452,7 +1452,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"croner@npm:11.0.1, croner@npm:^11.0.1":
+"croner@npm:11.1.0":
+  version: 11.1.0
+  resolution: "croner@npm:11.1.0"
+  checksum: 10c0/77a12997d3ca06839dbf6adb8c1a48fb270367572337b153c9fd1e172e0257a3a8d619214a696b4eb9fc868520febaefedce9eb9a2181ba3996ccef5bdc53a2b
+  languageName: node
+  linkType: hard
+
+"croner@npm:^11.0.1":
   version: 11.0.1
   resolution: "croner@npm:11.0.1"
   checksum: 10c0/566ff886955b5c9ce0f2fc6450e809bc1ba47d8b8c6ffc96b5a03edbcb7c7ed788ff824d28975204dba54994d62922de7b940f6fe19c5a3b048d131d475080fa
@@ -3735,7 +3742,7 @@ __metadata:
   resolution: "vatsim-radar-data@workspace:."
   dependencies:
     "@types/node": "npm:26.6.11"
-    croner: "npm:11.0.1"
+    croner: "npm:11.1.0"
     nitropack: "npm:2.14.0"
     sharp: "npm:0.35.6"
   languageName: unknown

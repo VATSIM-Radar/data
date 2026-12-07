@@ -13,7 +13,7 @@
   },
   "packageManager": "yarn@4.19.0",
   "dependencies": {
-    "croner": "11.0.1",
+    "croner": "11.1.0",
     "sharp": "0.35.6"
   }
 }
