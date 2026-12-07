@@ -1746,5 +1746,11 @@
     "name": "AirBorneo",
     "callsign": "BORNEO",
     "virtual": false
+  },
+   {
+    "icao": "DYE",
+    "name": "Dynamic Virtual",
+    "callsign": "Dynamic",
+    "virtual": true
   }
 ]
