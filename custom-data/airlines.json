@@ -1746,5 +1746,11 @@
     "name": "AirBorneo",
     "callsign": "BORNEO",
     "virtual": false
+  },
+  {
+    "icao": "CCN",
+    "name": "Coconut Air",
+    "callsign": "COCONUT",
+    "virtual": true
   }
 ]
