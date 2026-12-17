@@ -1748,3 +1748,10 @@
     "virtual": false
   }
 ]
+  {
+    "icao": "OCF",
+    "name": "Air Oceanic Freight",
+    "callsign": "OCEANIC FREIGHT",
+    "virtual": true
+  }
+]
