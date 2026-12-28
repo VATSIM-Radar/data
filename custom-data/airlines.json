@@ -1,4 +1,10 @@
 [
+    {
+    "icao": "DRC",
+    "name": "DRACAIR",
+    "callsign": "DRACAIR",
+    "virtual": true
+  },
   {
     "icao": "VNR",
     "name": "VinciAir",
