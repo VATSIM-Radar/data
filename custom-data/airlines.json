@@ -1746,5 +1746,11 @@
     "name": "AirBorneo",
     "callsign": "BORNEO",
     "virtual": false
+  },
+  {
+    "icao": "XCM",
+    "name": "Coastmark Executive",
+    "callsign": "COASTMARK",
+    "virtual": true
   }
 ]
