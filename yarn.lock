@@ -979,12 +979,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:26.6.11":
-  version: 26.6.11
-  resolution: "@types/node@npm:26.6.11"
+"@types/node@npm:26.6.12":
+  version: 26.6.12
+  resolution: "@types/node@npm:26.6.12"
   dependencies:
     undici-types: "npm:~8.9.0"
-  checksum: 10c0/9771f1140557ee98f65de05fdc50a4da8d0e602bbbedf206b41f679f95fb52c9a39d854ad813dc3e4f1fb9a4c22f1b4d324607eb299670c515d3ab093701e815
+  checksum: 10c0/b14bf7f9c70115e5fb5d908e59546ec1573a3f04b3df49d49f35e1f439871361e52f585c7e4cb1c4d49e4246aa06f6909bce2570b63803eee13ccfa555786d31
   languageName: node
   linkType: hard
 
@@ -1452,10 +1452,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"croner@npm:11.1.0":
-  version: 11.1.0
-  resolution: "croner@npm:11.1.0"
-  checksum: 10c0/77a12997d3ca06839dbf6adb8c1a48fb270367572337b153c9fd1e172e0257a3a8d619214a696b4eb9fc868520febaefedce9eb9a2181ba3996ccef5bdc53a2b
+"croner@npm:11.2.2":
+  version: 11.2.2
+  resolution: "croner@npm:11.2.2"
+  checksum: 10c0/9071b8909a5a8c93bf6300e120efadc57cadb16af46c68516f6429680ca1c3a655d181f354e3703ea2f0153b44df8b08d543ad7da7d40034f387c22f0fec2df8
   languageName: node
   linkType: hard
 
@@ -3741,8 +3741,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "vatsim-radar-data@workspace:."
   dependencies:
-    "@types/node": "npm:26.6.11"
-    croner: "npm:11.1.0"
+    "@types/node": "npm:26.6.12"
+    croner: "npm:11.2.2"
     nitropack: "npm:2.14.0"
     sharp: "npm:0.35.6"
   languageName: unknown
